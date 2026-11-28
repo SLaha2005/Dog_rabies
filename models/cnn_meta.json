@@ -1,0 +1,12 @@
+{
+  "classes": [
+    "healthy",
+    "not_dog",
+    "rabid"
+  ],
+  "class_to_idx": {
+    "healthy": 0,
+    "not_dog": 1,
+    "rabid": 2
+  }
+}

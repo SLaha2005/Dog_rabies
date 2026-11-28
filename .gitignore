@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.vscode/
+*.mp4
+*.wav
+temp_*
